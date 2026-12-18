@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://anima1612.github.io/Anima-/sitemap.xml
