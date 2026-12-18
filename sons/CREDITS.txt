@@ -1,0 +1,18 @@
+Crédits des sons d’ambiance d’Anima
+Enregistrements libres de droits (licence CC0 1.0, domaine public), issus des packs « mangarr-sounds » (https://github.com/Asion001/mangarr-sounds), eux-mêmes tirés de Freesound.
+Convertis en MP3 et mis au même volume pour Anima. L’attribution n’est pas obligatoire en CC0, elle est donnée avec reconnaissance.
+
+- rain-soft.mp3 : « Rain », chrscrwfrd18 (Freesound), CC0 1.0 — https://freesound.org/people/chrscrwfrd18/sounds/156994/
+- rain-passing.mp3 : « Rain Slowly Passing TREATED LOOP Edgewater 06192020 », speakwithanimals (Freesound), CC0 1.0 — https://freesound.org/people/speakwithanimals/sounds/525046/
+- rain-thunder.mp3 : « Rain and Thunder 4 », FlatHill (Freesound), CC0 1.0 — https://freesound.org/people/FlatHill/sounds/237729/
+- campfire.mp3 : « 1103campfire1 », moxobna (Freesound), CC0 1.0 — https://freesound.org/people/moxobna/sounds/62487/
+- ocean-waves.mp3 : « Ocean Waves », Noted451 (Freesound), CC0 1.0 — https://freesound.org/people/Noted451/sounds/531015/
+- big-waves.mp3 : « Big waves hit land », straget (Freesound), CC0 1.0 — https://freesound.org/people/straget/sounds/412308/
+- underwater.mp3 : « underwater », yosarrian (Freesound), CC0 1.0 — https://freesound.org/people/yosarrian/sounds/179927/
+- winter-wind.mp3 : « winter wind 01c », klangfabrik (Freesound), CC0 1.0 — https://freesound.org/people/klangfabrik/sounds/117513/
+- arctic-wind.mp3 : « Wind  Artic  Cold », cobratronik (Freesound), CC0 1.0 — https://freesound.org/people/cobratronik/sounds/117136/
+- stream-close.mp3 : « Stream River Water Up Close », jackthemurray (Freesound), CC0 1.0 — https://freesound.org/people/jackthemurray/sounds/433589/
+- mountain-river.mp3 : « Relaxing, Mountains, Rivers, Streams, Running Water », INNORECORDS (Freesound), CC0 1.0 — https://freesound.org/people/INNORECORDS/sounds/469009/
+- night-crickets.mp3 : « Night Crickets Back Porch », hdfreema (Freesound), CC0 1.0 — https://freesound.org/people/hdfreema/sounds/333221/
+- forest-spring.mp3 : « sfx amb forest spring afternoon-01 », bajko (Freesound), CC0 1.0 — https://freesound.org/people/bajko/sounds/385280/
+- forest-birds.mp3 : « birds 1 », Dalibor (Freesound), CC0 1.0 — https://freesound.org/people/Dalibor/sounds/34180/

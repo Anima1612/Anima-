@@ -1,0 +1,16 @@
+{
+  "name": "Anima – bien-être et TCC",
+  "short_name": "Anima",
+  "description": "Application gratuite de bien-être : humeur, respiration, journal de pensées, séances guidées et sons apaisants.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1b0f4a",
+  "theme_color": "#1b0f4a",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
